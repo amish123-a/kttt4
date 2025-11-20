@@ -1,0 +1,147 @@
+ul{
+    list-style: none;
+    display: flex;
+    color:  rgb(160, 196, 228);;
+    gap: 50px;
+    font-size: 30px;
+
+}
+@media (max-width: 700px){
+    ul{
+        font-size: 20px;
+        color:  rgb(160, 196, 228);
+    }
+    .am{
+   background-color: rgb(121, 108, 108);
+    height: 200px;
+    width: 200px;
+}
+.ii{
+   background-color: rgb(121, 108, 108);
+    height: 200px;
+    width: 200px;
+}
+.na{
+   background-color: rgb(121, 108, 108);
+    height: 200px;
+    width: 200px;
+}
+}
+@media (max-width: 400px){
+    ul{
+        flex-direction: column;
+        align-items: center;
+    }
+    .am{
+   background-color: rgb(121, 108, 108);
+    height: 100px;
+    width: 100px;
+   
+}
+.ii{
+   background-color: rgb(121, 108, 108);
+    height: 100px;
+    width: 100px;
+  
+}
+.na{
+   background-color: rgb(121, 108, 108);
+    height: 100px;
+    width: 100px;
+    
+}
+}
+@media (max-width: 500px){
+    ul{
+        flex-direction: column;
+        align-items: center;
+    }
+    .am{
+   background-color: rgb(121, 108, 108);
+    height: 100px;
+    width: 100px;
+   
+}
+.ii{
+   background-color: rgb(121, 108, 108);
+    height: 100px;
+    width: 100px;
+  
+}
+.na{
+   background-color: rgb(121, 108, 108);
+    height: 100px;
+    width: 300px;
+    
+}
+.as{
+   background-color: rgb(255, 255, 255);
+    height: 300px;
+    width: 300px;
+}
+.av{
+   background-color: rgb(255, 255, 255);
+    height: 300px;
+    width: 300px;
+}
+.ap{
+   background-color: rgb(255, 255, 255);
+    height: 300px;
+    width: 300px;
+}
+
+}
+
+body{
+    background-color: rgb(160, 196, 228);
+}
+
+.conteiner{
+    font-size: 20px;
+     display: flex;
+    justify-content: center;
+    max-width: 650px;
+    margin: 0 auto;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.am{
+   background-color: rgb(255, 255, 255);
+    height: 300px;
+    width: 300px;
+    border-radius: 10% 0 10% 0;
+}
+.ii{
+   background-color: rgb(255, 255, 255);
+    height: 300px;
+    width: 300px;
+    border-radius: 10% 0 10% 0;
+}
+.na{
+   background-color: rgb(255, 255, 255);
+    height: 300px;
+    width: 300px;
+    border-radius: 10% 0 10% 0;
+}
+.as{
+   background-color: rgb(255, 255, 255);
+    height: 300px;
+    width: 300px;
+    border-radius: 10% 0 10% 0;
+}
+.av{
+   background-color: rgb(255, 255, 255);
+    height: 300px;
+    width: 300px;
+    border-radius: 10% 0 10% 0;
+}
+.ap{
+   background-color: rgb(255, 255, 255);
+    height: 300px;
+    width: 300px;
+    border-radius: 10% 0 10% 0;
+}
+
+h1{
+    color:  rgb(160, 196, 228);;
+}
